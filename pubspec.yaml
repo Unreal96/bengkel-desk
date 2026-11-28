@@ -1,0 +1,43 @@
+name: workshop_management
+description: "Workshop Management System — Aplikasi pencatatan servis kendaraan offline untuk bengkel."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider:
+
+  # Database (Drift + SQLite)
+  drift:
+  drift_flutter:
+  sqlite3_flutter_libs:
+
+  # Utilities
+  path_provider:
+  path:
+  file_picker:
+  csv:
+  intl:
+
+  # Window Management (desktop)
+  window_manager:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Drift code generation
+  drift_dev:
+  build_runner:
+
+flutter:
+  uses-material-design: true
